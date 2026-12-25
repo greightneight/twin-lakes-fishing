@@ -1,0 +1,12 @@
+.DS_Store
+xcuserdata/
+DerivedData/
+build/
+__pycache__/
+.env
+*.p8
+*.p12
+*.mobileprovision
+# never share a real catch log
+catch-log*.csv
+fishing-*.json

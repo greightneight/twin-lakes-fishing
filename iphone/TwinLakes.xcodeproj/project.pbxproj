@@ -1,0 +1,56 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 77;
+	objects = {
+		A00000000000000000000001 /* look in Resources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000002; };
+		A00000000000000000000002 /* look */ = {isa = PBXFileReference; lastKnownFileType = folder; name = look; path = ../app/look; sourceTree = SOURCE_ROOT; };
+		A00000000000000000000003 /* TwinLakes.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TwinLakes.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A00000000000000000000004 /* TwinLakes */ = {isa = PBXFileSystemSynchronizedRootGroup; path = TwinLakes; sourceTree = "<group>"; };
+		A00000000000000000000005 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A00000000000000000000006 = {isa = PBXGroup; children = (A00000000000000000000004, A00000000000000000000002, A00000000000000000000005, A00000000000000000000007); sourceTree = "<group>"; };
+		A00000000000000000000007 /* Products */ = {isa = PBXGroup; children = (A00000000000000000000003); name = Products; sourceTree = "<group>"; };
+		A00000000000000000000008 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A00000000000000000000009 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A0000000000000000000000A /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (A00000000000000000000001); runOnlyForDeploymentPostprocessing = 0; };
+		A0000000000000000000000B /* TwinLakes */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A0000000000000000000000E;
+			buildPhases = (A00000000000000000000008, A00000000000000000000009, A0000000000000000000000A);
+			buildRules = ();
+			dependencies = ();
+			fileSystemSynchronizedGroups = (A00000000000000000000004);
+			name = TwinLakes;
+			productName = TwinLakes;
+			productReference = A00000000000000000000003;
+			productType = "com.apple.product-type.application";
+		};
+		A0000000000000000000000C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 1600; };
+			buildConfigurationList = A0000000000000000000000D;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base);
+			mainGroup = A00000000000000000000006;
+			productRefGroup = A00000000000000000000007;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (A0000000000000000000000B);
+		};
+		A0000000000000000000000D = {isa = XCConfigurationList; buildConfigurations = (A00000000000000000000010, A00000000000000000000011); defaultConfigurationName = Release; };
+		A0000000000000000000000E = {isa = XCConfigurationList; buildConfigurations = (A00000000000000000000012, A00000000000000000000013); defaultConfigurationName = Release; };
+		A00000000000000000000010 /* Debug */ = {isa = XCBuildConfiguration; name = Debug; buildSettings = {
+			ALWAYS_SEARCH_USER_PATHS = NO; SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SWIFT_VERSION = 5.0;
+			ONLY_ACTIVE_ARCH = YES; ENABLE_TESTABILITY = YES; DEBUG_INFORMATION_FORMAT = dwarf;
+			SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; }; };
+		A00000000000000000000011 /* Release */ = {isa = XCBuildConfiguration; name = Release; buildSettings = {
+			ALWAYS_SEARCH_USER_PATHS = NO; SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SWIFT_VERSION = 5.0;
+			DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; SWIFT_COMPILATION_MODE = wholemodule; VALIDATE_PRODUCT = YES; }; };
+		A00000000000000000000012 /* Debug */ = {isa = XCBuildConfiguration; name = Debug; baseConfigurationReference = A00000000000000000000014; buildSettings = {}; };
+		A00000000000000000000013 /* Release */ = {isa = XCBuildConfiguration; name = Release; baseConfigurationReference = A00000000000000000000014; buildSettings = {}; };
+		A00000000000000000000014 /* App.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = App.xcconfig; sourceTree = SOURCE_ROOT; };
+	};
+	rootObject = A0000000000000000000000C;
+}
